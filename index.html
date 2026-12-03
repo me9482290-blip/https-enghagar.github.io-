@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eng Hagar | كل حاجة</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',sans-serif}
+body{background:#fff0f5;color:#333;padding-bottom:40px}
+header{position:relative;height:280px;overflow:hidden}
+header img{width:100%;height:100%;object-fit:cover}
+header .overlay{position:absolute;inset:0;background:rgba(0,0,0,.55);display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;text-align:center;padding:20px}
+header h1{font-size:32px}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:15px}
+.tab{padding:11px 18px;border-radius:30px;border:0;font-weight:bold;cursor:pointer;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.1)}
+.tab.active{background:#ff5c9e;color:#fff}
+.card{background:#fff;margin:15px;border-radius:20px;overflow:hidden;box-shadow:0 5px 20px rgba(255,100,160,.15)}
+.card img{width:100%;height:180px;object-fit:cover;display:block}
+.card-body{padding:15px}
+.card-body h3{color:#e84393;margin-bottom:6px}
+.card-body p{font-size:14px;line-height:1.7;color:#666}
+iframe{width:100%;border-radius:15px;margin-top:10px;aspect-ratio:16/9;border:0}
+select,input{width:100%;padding:12px;border-radius:12px;border:2px solid #ffb6d9;margin:8px 0;font-size:16px;background:#fff}
+.btn{display:block;text-align:center;background:#e84393;color:#fff;padding:13px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:12px;border:0;cursor:pointer}
+.btn-green{background:#25D366}
+.btn-small{display:inline-block;padding:8px 14px;border-radius:20px;background:#ffe0ec;color:#e84393;font-weight:bold;border:0;margin:3px;cursor:pointer}
+.ayah{background:#fff9fb;border:1px solid #ffd6e7;padding:12px;border-radius:12px;margin-bottom:8px;line-height:2.1;font-size:19px}
+.ayah b{color:#e84393}
+audio{width:100%;margin-top:10px;position:sticky;top:0;z-index:10}
+.surah-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:10px}
+.surah-item{background:#fff;border:2px solid #ffd6e7;border-radius:15px;padding:12px 5px;text-align:center;cursor:pointer}
+.surah-item b{color:#e84393;font-size:18px;display:block}
+.surah-item span{font-size:12px;color:#888}
+.surah-item:hover{background:#ff5c9e;color:#fff}
+.surah-item:hover b,.surah-item:hover span{color:#fff}
+</style>
+</head>
+<body>
+<header>
+<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1000&q=80">
+<div class="overlay"><h1>💖 أكاديمية Eng Hagar 💖</h1><p>بايثون • جافا سكريبت • ذكاء اصطناعي • 114 سورة كاملة</p></div>
+</header>
+
+<div class="tabs">
+<button class="tab" onclick="showTab('python',this)">🐍 بايثون</button>
+<button class="tab" onclick="showTab('js',this)">💛 جافا سكريبت</button>
+<button class="tab" onclick="showTab('ai',this)">🤖 ذكاء اصطناعي</button>
+<button class="tab active" onclick="showTab('quran',this)">📖 قرآن - 114 سورة</button>
+</div>
+
+<div id="python" style="display:none">
+<div class="card"><img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=900&q=80"><div class="card-body"><h3>🐍 بايثون من الصفر</h3><p>متغيرات، طباعة، شروط، تكرار، مشاريع.</p><iframe src="https://www.youtube.com/embed/mvZHDpCHphk" allowfullscreen></iframe><iframe src="https://www.youtube.com/embed/8Dg0sYl9v6E" allowfullscreen></iframe><a class="btn btn-green" href="https://wa.me/201000000000?text=عايز احجز كورس بايثون">احجز بايثون 📲</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&q=80"><div class="card-body"><h3>🐍 مشاريع بايثون</h3><p>آلة حاسبة، لعبة، بوت واتساب.</p><iframe src="https://www.youtube.com/embed/1kU7pL5yP7w" allowfullscreen></iframe></div></div>
+</div>
+
+<div id="js" style="display:none">
+<div class="card"><img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=900&q=80"><div class="card-body"><h3>💛 جافا سكريبت من الصفر</h3><p>اللغة اللي بتشغل كل المواقع.</p><iframe src="https://www.youtube.com/embed/PkZNo7MFNFg" allowfullscreen></iframe><iframe src="https://www.youtube.com/embed/W6NZfCO5SIk" allowfullscreen></iframe><a class="btn btn-green" href="https://wa.me/201000000000?text=عايز احجز كورس جافا سكريبت">احجز JS 📲</a></div></div>
+</div>
+
+<div id="ai" style="display:none">
+<div class="card"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&q=80"><div class="card-body"><h3>🤖 ذكاء اصطناعي</h3><p>ChatGPT، عمل صور، عمل بوت ببايثون.</p><iframe src="https://www.youtube.com/embed/2ePf9rue1Ao" allowfullscreen></iframe><iframe src="https://www.youtube.com/embed/Sqa8Zo2XWc4" allowfullscreen></iframe><a class="btn btn-green" href="https://wa.me/201000000000?text=عايز احجز كورس ذكاء اصطناعي">احجز AI 📲</a></div></div>
+</div>
+
+<!-- QURAN ALL -->
+<div id="quran">
+<div class="card"><div class="card-body">
+<h3>📖 القرآن الكريم - كل السور</h3>
+<p>دوس على أي سورة هتفتح كاملة على طول 👇</p>
+<input id="searchInput" placeholder="🔍 دور على سورة... اكتب الفاتحة، يس، الكهف" oninput="filterSurahs()">
+<div style="text-align:center;margin-top:8px">
+<button class="btn-small" onclick="showJuz('عم')">جزء عم 🌸</button>
+<button class="btn-small" onclick="showJuz('تبارك')">جزء تبارك ✨</button>
+<button class="btn-small" onclick="showJuz('قد سمع')">جزء قد سمع 💖</button>
+<button class="btn-small" onclick="showJuz('all')">كل السور 📖</button>
+</div>
+<select id="sheikhSelect">
+<option value="ar.alafasy">مشاري العفاسي</option>
+<option value="ar.ahmedajamy">أحمد بن علي العجمي</option>
+<option value="ar.azizalili">عبد الباسط عبد الصمد</option>
+<option value="ar.husary">الحصري</option>
+<option value="ar.husarymujawwad">الحصري مجود</option>
+<option value="ar.mahermuaiqly">ماهر المعيقلي</option>
+<option value="ar.minshawi">المنشاوي</option>
+<option value="ar.minshawimujawwad">المنشاوي مجود</option>
+<option value="ar.aymanswoaid">أيمن سويد</option>
+<option value="ar.parhizgar">شهريار برهيزكار</option>
+<option value="ar.ibrahimwalk">إبراهيم والك</option>
+<option value="ar.abdullahawadaljuhany">عبد الله الجهني</option>
+<option value="ar.abdulrahmanalsudais">عبد الرحمن السديس</option>
+<option value="ar.abdulbasitmurattal">عبد الباسط مرتل</option>
+</select>
+</div></div>
+
+<div class="card"><div class="card-body">
+<h3 id="surahTitle">دوس على أي سورة من اللي تحت 👇</h3>
+<audio id="player" controls></audio>
+<div id="ayahs"></div>
+</div></div>
+
+<div class="card"><div class="card-body"><h3>📚 كل السور - 114 سورة</h3></div><div class="surah-grid" id="surahGrid"></div></div>
+</div>
+
+<script>
+function showTab(id,btn){
+['python','js','ai','quran'].forEach(t=>document.getElementById(t).style.display=t==id?'block':'none');
+document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));btn.classList.add('active');
+}
+let allSurahs=[];
+fetch('https://api.alquran.cloud/v1/surah').then(r=>r.json()).then(d=>{
+allSurahs=d.data; renderSurahs(allSurahs);
+});
+function renderSurahs(list){
+let grid=document.getElementById('surahGrid');grid.innerHTML='';
+list.forEach(s=>{
+let div=document.createElement('div');div.className='surah-item';
+div.innerHTML='<b>'+s.name+'</b><span>'+s.number+' - '+s.numberOfAyahs+' آية - '+s.revelationType+'</span>';
+div.onclick=()=>loadSurahByNum(s.number);
+grid.appendChild(div);
+});
+}
+function filterSurahs(){
+let q=document.getElementById('searchInput').value;
+let filtered=allSurahs.filter(s=>s.name.includes(q)||s.englishName.toLowerCase().includes(q.toLowerCase()));
+renderSurahs(filtered);
+}
+function showJuz(type){
+if(type=='all'){renderSurahs(allSurahs);return;}
+if(type=='عم'){renderSurahs(allSurahs.filter(s=>s.number>=78));}
+if(type=='تبارك'){renderSurahs(allSurahs.filter(s=>s.number>=67 && s.number<=77));}
+if(type=='قد سمع'){renderSurahs(allSurahs.filter(s=>s.number>=58 && s.number<=66));}
+window.scrollTo({top:document.getElementById('surahGrid').offsetTop-20,behavior:'smooth'});
+}
+let audios=[];let current=0;
+async function loadSurahByNum(num){
+let sheikh=document.getElementById('sheikhSelect').value;
+let res=await fetch(`https://api.alquran.cloud/v1/surah/${num}/${sheikh}`);
+let data=await res.json();let surah=data.data;
+document.getElementById('surahTitle').textContent=surah.name+' - '+surah.englishName+' - '+surah.numberOfAyahs+' آية';
+let box=document.getElementById('ayahs');box.innerHTML='';
+audios=surah.ayahs.map(a=>a.audio);current=0;
+surah.ayahs.forEach(a=>{let div=document.createElement('div');div.className='ayah';div.innerHTML='<b>'+a.numberInSurah+' - </b>'+a.text;box.appendChild(div);});
+let player=document.getElementById('player');player.src=audios[0];player.play();
+player.onended=()=>{current++;if(current<audios.length){player.src=audios[current];player.play();}};
+window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
